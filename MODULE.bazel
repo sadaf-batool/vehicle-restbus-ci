@@ -1,0 +1,9 @@
+module(
+    name = "vehicle_restbus_ci",
+    version = "1.0.0",
+)
+
+bazel_dep(
+    name = "rules_python",
+    version = "1.6.3",
+)

@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .vscode/
+bazel-bin/
+bazel-out/
+bazel-testlogs/
+bazel-*/

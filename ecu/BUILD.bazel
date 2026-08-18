@@ -1,0 +1,15 @@
+load("@rules_python//python:defs.bzl", "py_library")
+
+py_library(
+    name = "ecu",
+    srcs = [
+        "__init__.py",
+        "bms.py",
+        "motor.py",
+        "vcu.py",
+    ],
+    deps = [
+        "//can",
+    ],
+    visibility = ["//visibility:public"],
+)

@@ -1,0 +1,11 @@
+load("@rules_python//python:defs.bzl", "py_test")
+
+py_test(
+    name = "vcu_tests",
+    srcs = ["test_vcu.py"],
+    main = "test_vcu.py",
+    deps = [
+        "//can",
+        "//ecu",
+    ],
+)
